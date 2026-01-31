@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+.cache/
+.turbo/
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# IDE settings (keep these local)
+.vscode/settings.json
+.vscode/extensions.json
+
+# Backend specific (if applicable)
+*.mo.bak
+
+# Generated files
+**/generated/*
+
+# OS specific
+.env.production
+.env.test
